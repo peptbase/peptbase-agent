@@ -1,0 +1,11 @@
+{
+  "tool": "peptbase_compare",
+  "baseUrl": "http://localhost:3000",
+  "method": "POST",
+  "path": "/api/compare",
+  "body": {
+    "peptides": ["bpc-157", "tb-500"],
+    "mode": "deep",
+    "provider": "local"
+  }
+}

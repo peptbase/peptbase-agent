@@ -1,0 +1,34 @@
+{
+  "name": "peptbase-agent",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test:api": "node scripts/test-api.mjs",
+    "test:protected": "node scripts/test-protected-api.mjs",
+    "db:seed": "node scripts/seed-supabase-peptides.mjs",
+    "db:check": "node scripts/check-supabase-data.mjs",
+    "check": "npm run test:api"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "@supabase/supabase-js": "^2.105.3",
+    "bs58": "^6.0.0",
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.0.0"
+  },
+  "overrides": {
+    "postcss": "^8.5.10"
+  }
+}

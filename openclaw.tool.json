@@ -1,0 +1,45 @@
+{
+  "name": "peptbase_analyst",
+  "version": "0.1.0",
+  "description": "External HTTP research agent for PeptBase peptide intelligence.",
+  "baseUrl": "http://localhost:3000",
+  "auth": {
+    "type": "api_key_or_wallet_session",
+    "apiKeyHeader": "x-peptbase-api-key",
+    "walletSessionHeader": "Authorization: Bearer <session_token>",
+    "requiredWhen": "PEPTBASE_REQUIRE_API_KEY=true"
+  },
+  "tools": [
+    {
+      "name": "ask",
+      "method": "POST",
+      "path": "/api/agent",
+      "description": "Ask a peptide research question."
+    },
+    {
+      "name": "compare",
+      "method": "POST",
+      "path": "/api/compare",
+      "description": "Compare 2 to 4 peptides."
+    },
+    {
+      "name": "protocol",
+      "method": "POST",
+      "path": "/api/protocol",
+      "description": "Build a research-context peptide stack summary."
+    },
+    {
+      "name": "profile",
+      "method": "GET",
+      "path": "/api/peptide/{slug}",
+      "description": "Get a peptide profile by slug."
+    }
+  ],
+  "safety": {
+    "scope": "research_and_education_only",
+    "medicalAdvice": false,
+    "personalizedDosing": false,
+    "requiresDisclaimer": true,
+    "walletGatedAccess": "challenge_nonce_flow"
+  }
+}

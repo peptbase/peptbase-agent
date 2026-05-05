@@ -1,0 +1,12 @@
+{
+  "tool": "peptbase_protocol",
+  "baseUrl": "http://localhost:3000",
+  "method": "POST",
+  "path": "/api/protocol",
+  "body": {
+    "goal": "recovery",
+    "risk_level": "conservative",
+    "mode": "research",
+    "provider": "local"
+  }
+}

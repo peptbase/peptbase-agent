@@ -1,0 +1,155 @@
+{
+  "name": "peptbase-agent",
+  "displayName": "PeptBase Agent",
+  "version": "0.1.0",
+  "description": "Research-grade peptide intelligence agent for querying PeptBase peptide profiles, mechanisms, comparisons, protocol research context, and citations.",
+  "homepage": "https://www.peptbase.xyz",
+  "openclaw": {
+    "type": "external-http-tool",
+    "runtime": "remote",
+    "contracts": {
+      "tools": [
+        {
+          "name": "peptbase_ask",
+          "description": "Ask PeptBase Analyst a peptide research question using local PeptBase context and optional LLM-assisted structured output.",
+          "method": "POST",
+          "path": "/api/agent",
+          "inputSchema": {
+            "type": "object",
+            "required": ["question"],
+            "properties": {
+              "question": {
+                "type": "string",
+                "description": "A peptide research question, for example: What is the mechanism of BPC-157?"
+              },
+              "mode": {
+                "type": "string",
+                "enum": ["quick", "research", "deep"],
+                "default": "research"
+              },
+              "provider": {
+                "type": "string",
+                "enum": ["local", "copilot"],
+                "default": "copilot"
+              }
+            }
+          }
+        },
+        {
+          "name": "peptbase_compare",
+          "description": "Compare 2 to 4 peptides using local PeptBase context and structured research output.",
+          "method": "POST",
+          "path": "/api/compare",
+          "inputSchema": {
+            "type": "object",
+            "required": ["peptides"],
+            "properties": {
+              "peptides": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 4,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "mode": {
+                "type": "string",
+                "enum": ["quick", "research", "deep"],
+                "default": "research"
+              },
+              "provider": {
+                "type": "string",
+                "enum": ["local", "copilot"],
+                "default": "copilot"
+              }
+            }
+          }
+        },
+        {
+          "name": "peptbase_protocol",
+          "description": "Build a research-context peptide stack summary for a supported goal. This is not a treatment plan and does not provide personalized dosing.",
+          "method": "POST",
+          "path": "/api/protocol",
+          "inputSchema": {
+            "type": "object",
+            "required": ["goal", "risk_level"],
+            "properties": {
+              "goal": {
+                "type": "string",
+                "enum": [
+                  "recovery",
+                  "longevity",
+                  "sleep",
+                  "fat_loss",
+                  "inflammation",
+                  "cognitive_support",
+                  "skin"
+                ]
+              },
+              "risk_level": {
+                "type": "string",
+                "enum": ["conservative", "balanced", "experimental"]
+              },
+              "mode": {
+                "type": "string",
+                "enum": ["quick", "research", "deep"],
+                "default": "research"
+              },
+              "provider": {
+                "type": "string",
+                "enum": ["local", "copilot"],
+                "default": "copilot"
+              }
+            }
+          }
+        },
+        {
+          "name": "peptbase_get_profile",
+          "description": "Retrieve a structured PeptBase peptide profile by slug.",
+          "method": "GET",
+          "path": "/api/peptide/{slug}",
+          "inputSchema": {
+            "type": "object",
+            "required": ["slug"],
+            "properties": {
+              "slug": {
+                "type": "string",
+                "description": "Peptide slug, for example: bpc-157"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "configSchema": {
+      "type": "object",
+      "required": ["baseUrl"],
+      "properties": {
+        "baseUrl": {
+          "type": "string",
+          "description": "Base URL of the deployed PeptBase Agent API, for example: https://agent.peptbase.xyz"
+        },
+        "apiKey": {
+          "type": "string",
+          "description": "Optional PeptBase API key for protected deployments."
+        },
+        "walletAuthEnabled": {
+          "type": "boolean",
+          "description": "Whether wallet-gated access is enabled for the deployment."
+        }
+      }
+    },
+    "security": {
+      "apiKeyHeader": "x-peptbase-api-key",
+      "walletSessionHeader": "Authorization: Bearer <session_token>",
+      "apiKeyRequiredWhen": "PEPTBASE_REQUIRE_API_KEY=true",
+      "walletGatedAccess": "challenge_nonce_flow",
+      "readOnly": true
+    },
+    "uiHints": {
+      "category": "research",
+      "tags": ["peptide", "research", "biohacking", "citations", "knowledge-base"],
+      "safety": "research-only"
+    }
+  }
+}

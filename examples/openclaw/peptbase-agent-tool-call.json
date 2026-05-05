@@ -1,0 +1,11 @@
+{
+  "tool": "peptbase_ask",
+  "baseUrl": "http://localhost:3000",
+  "method": "POST",
+  "path": "/api/agent",
+  "body": {
+    "question": "What is the mechanism of BPC-157?",
+    "mode": "research",
+    "provider": "local"
+  }
+}

@@ -1,0 +1,169 @@
+[
+  {
+    "id": "pep_bpc_157",
+    "name": "BPC-157",
+    "slug": "bpc-157",
+    "category": "Tissue repair research peptide",
+    "summary": "BPC-157 is a synthetic pentadecapeptide commonly discussed in preclinical tissue integrity, gastrointestinal, vascular, tendon, and ligament research. Human evidence remains limited, so PeptBase frames it as a research compound rather than a medical intervention.",
+    "mechanism_of_action": "Research literature discusses BPC-157 in relation to cytoprotective signaling, nitric oxide pathways, angiogenesis-related processes, and interactions with inflammatory and repair pathways. These mechanisms are mostly described in animal, cellular, and exploratory models.",
+    "research_context": "BPC-157 is frequently studied in experimental models of soft tissue, gastrointestinal, vascular, and nervous system stress. Available publications are weighted toward preclinical work and narrative reviews, with limited controlled human data.",
+    "use_cases": [
+      "recovery",
+      "tissue_repair",
+      "gastrointestinal_research",
+      "vascular_research"
+    ],
+    "safety_notes": "Human safety, purity, route-specific risks, long-term effects, and drug interaction profiles are not well established in mainstream clinical literature. Non-prescribed use may involve uncertain product quality and regulatory risk.",
+    "dosing_notes": "No PeptBase dosing recommendation is provided. Published experimental designs vary by model, route, and endpoint, and should not be converted into human protocols without qualified oversight.",
+    "evidence_level": "preclinical",
+    "citations": [
+      {
+        "title": "Novel Cytoprotective Mediator, Stable Gastric Pentadecapeptide BPC 157. Vascular Recruitment and Gastrointestinal Tract Healing",
+        "authors": "Sikiric et al.",
+        "source": "Current Pharmaceutical Design",
+        "year": 2018,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29879879/"
+      },
+      {
+        "title": "Gastric pentadecapeptide body protection compound BPC 157 and its role in accelerating musculoskeletal soft tissue healing",
+        "authors": "Chang et al.",
+        "source": "Cell and Tissue Research",
+        "year": 2019,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30915550/"
+      }
+    ]
+  },
+  {
+    "id": "pep_tb_500",
+    "name": "TB-500",
+    "slug": "tb-500",
+    "category": "Thymosin beta-4 fragment research peptide",
+    "summary": "TB-500 is commonly described as a synthetic peptide related to thymosin beta-4 research, especially around actin dynamics, cell migration, angiogenesis, and tissue remodeling models. Evidence for branded or commercially sold TB-500 products should not be assumed equivalent to all thymosin beta-4 research.",
+    "mechanism_of_action": "Thymosin beta-4 biology is associated with actin binding and cytoskeletal organization, with downstream relevance to cell migration and tissue repair signaling in experimental systems. TB-500 discussions often focus on fragments or analogs, so exact compound identity matters.",
+    "research_context": "The strongest body of literature is around thymosin beta-4 and related sequences in cellular, animal, wound, corneal, and cardiovascular models. Direct human evidence for TB-500 as used in nonclinical peptide communities is limited.",
+    "use_cases": [
+      "recovery",
+      "tissue_repair",
+      "cell_migration_research",
+      "angiogenesis_research"
+    ],
+    "safety_notes": "Human safety data for TB-500 products is limited, and composition may differ between research suppliers. Angiogenesis and cell migration pathways can be biologically complex, so risk assessment should be conservative.",
+    "dosing_notes": "No PeptBase dosing recommendation is provided. Thymosin beta-4 and fragment studies use different compounds, routes, and models, making direct translation inappropriate.",
+    "evidence_level": "preclinical",
+    "citations": [
+      {
+        "title": "Thymosin beta4: actin-sequestering protein moonlights to repair injured tissues",
+        "authors": "Goldstein et al.",
+        "source": "Trends in Molecular Medicine",
+        "year": 2005,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16099219/"
+      },
+      {
+        "title": "Biological activities of thymosin beta4 defined by active sites in short peptide sequences",
+        "authors": "Philp et al.",
+        "source": "Current Pharmaceutical Design",
+        "year": 2010,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20179146/"
+      }
+    ]
+  },
+  {
+    "id": "pep_cjc_1295",
+    "name": "CJC-1295",
+    "slug": "cjc-1295",
+    "category": "Growth hormone-releasing hormone analog",
+    "summary": "CJC-1295 is a long-acting analog of growth hormone-releasing hormone studied for effects on growth hormone and IGF-1 signaling in controlled research settings. It should be described in endocrine research terms, not as a general wellness or performance treatment.",
+    "mechanism_of_action": "CJC-1295 is designed to activate growth hormone-releasing hormone receptors and extend exposure through albumin-binding chemistry, which can prolong growth hormone and IGF-1 responses in studied settings.",
+    "research_context": "Published human research includes small studies in healthy adults evaluating pharmacokinetics, pharmacodynamics, pulsatility, and short-term safety markers. Broader long-term outcome evidence is limited.",
+    "use_cases": [
+      "growth_hormone_axis",
+      "endocrine_research",
+      "metabolic_research"
+    ],
+    "safety_notes": "Growth hormone and IGF-1 pathway modulation may affect glucose handling, fluid balance, sleep, tissue growth signaling, and endocrine feedback. Use outside regulated clinical research may carry meaningful risk.",
+    "dosing_notes": "No PeptBase dosing recommendation is provided. Published studies used defined investigational protocols that should not be generalized to unsupervised use.",
+    "evidence_level": "early_clinical",
+    "citations": [
+      {
+        "title": "Prolonged stimulation of growth hormone (GH) and insulin-like growth factor I secretion by CJC-1295, a long-acting analog of GH-releasing hormone, in healthy adults",
+        "authors": "Teichman et al.",
+        "source": "The Journal of Clinical Endocrinology & Metabolism",
+        "year": 2006,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16352683/"
+      },
+      {
+        "title": "Pulsatile secretion of growth hormone (GH) persists during continuous stimulation by CJC-1295, a long-acting GH-releasing hormone analog",
+        "authors": "Ionescu et al.",
+        "source": "The Journal of Clinical Endocrinology & Metabolism",
+        "year": 2006,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17018654/"
+      }
+    ]
+  },
+  {
+    "id": "pep_ipamorelin",
+    "name": "Ipamorelin",
+    "slug": "ipamorelin",
+    "category": "Growth hormone secretagogue research peptide",
+    "summary": "Ipamorelin is a selective growth hormone secretagogue studied for its ability to stimulate growth hormone release through ghrelin receptor-related pathways. PeptBase describes it as an endocrine research peptide with limited clinical translation.",
+    "mechanism_of_action": "Ipamorelin is described as a growth hormone secretagogue receptor agonist with selectivity for growth hormone release in early pharmacology studies. It is commonly contrasted with less selective secretagogues in research discussions.",
+    "research_context": "Available literature includes pharmacology and pharmacokinetic-pharmacodynamic studies, including human volunteer research. Evidence remains limited for broad outcomes, long-term safety, and non-research use.",
+    "use_cases": [
+      "growth_hormone_axis",
+      "endocrine_research",
+      "recovery"
+    ],
+    "safety_notes": "Potential concerns include endocrine effects, glucose and appetite-related pathways, fluid retention, product quality, and unknown long-term risk. It should not be framed as a benign supplement.",
+    "dosing_notes": "No PeptBase dosing recommendation is provided. Research dosing is study-specific and not a consumer protocol.",
+    "evidence_level": "limited_human",
+    "citations": [
+      {
+        "title": "Ipamorelin, the first selective growth hormone secretagogue",
+        "authors": "Raun et al.",
+        "source": "European Journal of Endocrinology",
+        "year": 1998,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9849822/"
+      },
+      {
+        "title": "Pharmacokinetic-pharmacodynamic modeling of ipamorelin, a growth hormone releasing peptide, in human volunteers",
+        "authors": "Svensson et al.",
+        "source": "Clinical Pharmacology & Therapeutics",
+        "year": 1999,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10496658/"
+      }
+    ]
+  },
+  {
+    "id": "pep_semax",
+    "name": "Semax",
+    "slug": "semax",
+    "category": "ACTH fragment analog neuropeptide",
+    "summary": "Semax is a synthetic ACTH(4-7)-related peptide studied in neurobiology models, including neurotrophin expression, ischemia-reperfusion models, and cognitive research contexts. Its regulatory status and evidence base vary by country.",
+    "mechanism_of_action": "Research literature discusses Semax in relation to neurotrophin expression, inflammatory signaling, monoamine systems, and stress-response pathways. The mechanism appears multi-target and remains an active research topic.",
+    "research_context": "Semax has a body of Russian and international research, including animal models and selected human clinical contexts. PeptBase treats broad cognitive or neuroprotective claims as investigational unless tied to specific study designs.",
+    "use_cases": [
+      "cognitive_research",
+      "neurobiology_research",
+      "stress_response_research"
+    ],
+    "safety_notes": "Generalizable human safety data is limited, especially outside regulated products and defined clinical settings. Route, formulation quality, neurological history, and interacting medications are important unresolved variables.",
+    "dosing_notes": "No PeptBase dosing recommendation is provided. Study protocols and approved-use contexts outside the United States should not be translated into self-directed dosing guidance.",
+    "evidence_level": "mixed",
+    "citations": [
+      {
+        "title": "The heptapeptide SEMAX stimulates BDNF expression in different areas of the rat brain in vivo",
+        "authors": "Dolotov et al.",
+        "source": "Doklady Biological Sciences",
+        "year": 2003,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14556513/"
+      },
+      {
+        "title": "Brain Protein Expression Profile Confirms the Protective Effect of the ACTH(4-7)PGP Peptide (Semax) in a Rat Model of Cerebral Ischemia-Reperfusion",
+        "authors": "Dmitrieva et al.",
+        "source": "International Journal of Molecular Sciences",
+        "year": 2021,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34201112/"
+      }
+    ]
+  }
+]
